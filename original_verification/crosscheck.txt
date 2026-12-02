@@ -1,0 +1,9 @@
+360 1087 1 0 1
+420 1231 1 0 1
+960 2851 1 0 1
+1200 3691 1 0 1
+4860 14557 1 0 1
+7080 20389 1 0 1
+7740 23017 1 0 1
+14940 43189 1 0 1
+PASS: independent bitset and orbit-DP counts agree for all eight families.

@@ -1,0 +1,2 @@
+# Tested with Python 3.13.5. Original and depth-first checks use the standard library.
+numpy==2.3.5

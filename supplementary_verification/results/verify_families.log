@@ -1,0 +1,224 @@
+AM005 independent verification -- exact integer arithmetic
+Python 3.13.5
+========================================================================
+F1: m = 360, p = 1087
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^3 * 3^2 * 5^1, |D| = 24, sigma(m) = 1170 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 2172)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=1 DP=1
+    [OK] p: computed=1087 manuscript=1087
+    [OK] t = sigma(m): computed=1170 manuscript=1170
+    [OK] |D|: computed=24 manuscript=24
+    [OK] s(F) = t - p: computed=83 manuscript=83
+    [OK] s(C(F)) = t - 2m + 1: computed=451 manuscript=451
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 10, 12, 24, 36] manuscript=[1, 10, 12, 24, 36]
+    [OK] sum F: computed=83 manuscript=83
+    [OK] sum C(F): computed=451 manuscript=451
+    [OK] G (Table 2): computed=[10, 18, 20, 36] manuscript=[10, 18, 20, 36]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=84 manuscript=84
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=391320, 24 orbits, dict-DP, 0.4s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=425364840, 36 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3 (N=462371581080, 48 orbits, MITM, 2.1s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F2: m = 420, p = 1231
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^2 * 3^1 * 5^1 * 7^1, |D| = 24, sigma(m) = 1344 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 2460)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=1 DP=1
+    [OK] p: computed=1231 manuscript=1231
+    [OK] t = sigma(m): computed=1344 manuscript=1344
+    [OK] |D|: computed=24 manuscript=24
+    [OK] s(F) = t - p: computed=113 manuscript=113
+    [OK] s(C(F)) = t - 2m + 1: computed=505 manuscript=505
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 7, 21, 84] manuscript=[1, 7, 21, 84]
+    [OK] sum F: computed=113 manuscript=113
+    [OK] sum C(F): computed=505 manuscript=505
+    [OK] G (Table 2): computed=[7, 12, 35, 60] manuscript=[7, 12, 35, 60]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=114 manuscript=114
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=517020, 24 orbits, dict-DP, 0.7s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=636451620, 36 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3 (N=783471944220, 48 orbits, MITM, 2.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F3: m = 960, p = 2851
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^6 * 3^1 * 5^1, |D| = 28, sigma(m) = 3048 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 5700)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=1 DP=1
+    [OK] p: computed=2851 manuscript=2851
+    [OK] t = sigma(m): computed=3048 manuscript=3048
+    [OK] |D|: computed=28 manuscript=28
+    [OK] s(F) = t - p: computed=197 manuscript=197
+    [OK] s(C(F)) = t - 2m + 1: computed=1129 manuscript=1129
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 12, 32, 40, 48, 64] manuscript=[1, 12, 32, 40, 48, 64]
+    [OK] sum F: computed=197 manuscript=197
+    [OK] sum C(F): computed=1129 manuscript=1129
+    [OK] G (Table 2): computed=[10, 12, 80, 96] manuscript=[10, 12, 80, 96]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=198 manuscript=198
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=2736960, 28 orbits, dict-DP, 5.1s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=7803072960, 42 orbits, MITM, 0.2s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3: skipped (56 orbits, too large for exhaustive meet-in-the-middle here)
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F4: m = 1200, p = 3691
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^4 * 3^1 * 5^2, |D| = 30, sigma(m) = 3844 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 7380)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=3 DP=3
+    [OK] p: computed=3691 manuscript=3691
+    [OK] t = sigma(m): computed=3844 manuscript=3844
+    [OK] |D|: computed=30 manuscript=30
+    [OK] s(F) = t - p: computed=153 manuscript=153
+    [OK] s(C(F)) = t - 2m + 1: computed=1445 manuscript=1445
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 8, 24, 40, 80] manuscript=[1, 8, 24, 40, 80]
+    [OK] sum F: computed=153 manuscript=153
+    [OK] sum C(F): computed=1445 manuscript=1445
+    [OK] G (Table 2): computed=[20, 24, 50, 60] manuscript=[20, 24, 50, 60]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=154 manuscript=154
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=4429200, 30 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=16348177200, 45 orbits, MITM, 0.7s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3: skipped (60 orbits, too large for exhaustive meet-in-the-middle here)
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F5: m = 4860, p = 14557
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^2 * 3^5 * 5^1, |D| = 36, sigma(m) = 15288 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 29112)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=5 DP=5
+    [OK] p: computed=14557 manuscript=14557
+    [OK] t = sigma(m): computed=15288 manuscript=15288
+    [OK] |D|: computed=36 manuscript=36
+    [OK] s(F) = t - p: computed=731 manuscript=731
+    [OK] s(C(F)) = t - 2m + 1: computed=5569 manuscript=5569
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 10, 45, 81, 108, 486] manuscript=[1, 10, 45, 81, 108, 486]
+    [OK] sum F: computed=731 manuscript=731
+    [OK] sum C(F): computed=5569 manuscript=5569
+    [OK] G (Table 2): computed=[12, 36, 54, 90, 135, 405] manuscript=[12, 36, 54, 90, 135, 405]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=732 manuscript=732
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=70747020, 36 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=1029864370140, 54 orbits, MITM, 21.7s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3: skipped (72 orbits, too large for exhaustive meet-in-the-middle here)
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F6: m = 7080, p = 20389
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^3 * 3^1 * 5^1 * 59^1, |D| = 32, sigma(m) = 21600 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 40776)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=1 DP=1
+    [OK] p: computed=20389 manuscript=20389
+    [OK] t = sigma(m): computed=21600 manuscript=21600
+    [OK] |D|: computed=32 manuscript=32
+    [OK] s(F) = t - p: computed=1211 manuscript=1211
+    [OK] s(C(F)) = t - 2m + 1: computed=7441 manuscript=7441
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 30, 118, 236, 354, 472] manuscript=[1, 30, 118, 236, 354, 472]
+    [OK] sum F: computed=1211 manuscript=1211
+    [OK] sum C(F): computed=7441 manuscript=7441
+    [OK] G (Table 2): computed=[8, 24, 295, 885] manuscript=[8, 24, 295, 885]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=1212 manuscript=1212
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=144354120, 32 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=2943236152680, 48 orbits, MITM, 2.4s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3: skipped (64 orbits, too large for exhaustive meet-in-the-middle here)
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F7: m = 7740, p = 23017
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^2 * 3^2 * 5^1 * 43^1, |D| = 36, sigma(m) = 24024 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 46032)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=3 DP=3
+    [OK] p: computed=23017 manuscript=23017
+    [OK] t = sigma(m): computed=24024 manuscript=24024
+    [OK] |D|: computed=36 manuscript=36
+    [OK] s(F) = t - p: computed=1007 manuscript=1007
+    [OK] s(C(F)) = t - 2m + 1: computed=8545 manuscript=8545
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 15, 45, 129, 172, 645] manuscript=[1, 15, 45, 129, 172, 645]
+    [OK] sum F: computed=1007 manuscript=1007
+    [OK] sum C(F): computed=8545 manuscript=8545
+    [OK] G (Table 2): computed=[15, 30, 60, 129, 258, 516] manuscript=[15, 30, 60, 129, 258, 516]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=1008 manuscript=1008
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=178151580, 36 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=4100514916860, 54 orbits, MITM, 21.6s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3: skipped (72 orbits, too large for exhaustive meet-in-the-middle here)
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+F8: m = 14940, p = 43189
+  p prime: trial=True miller-rabin=True
+  p | m: False  (p > m: True)
+  m = 2^2 * 3^2 * 5^1 * 83^1, |D| = 36, sigma(m) = 45864 (formula and direct sum agree)
+  p <= sigma(m): True;  sigma(m) <= 2p-2: True (2p-2 = 86376)
+  6 | m (so every m p^k is pseudoperfect): True
+  outer sets A: DFS=1 DP=1; containing 1: DFS=0 DP=0
+  symmetric B (s=p-1): 1;  paired B (s(B)=s(C(B))=p-1): DFS=1 DP=1
+    [OK] p: computed=43189 manuscript=43189
+    [OK] t = sigma(m): computed=45864 manuscript=45864
+    [OK] |D|: computed=36 manuscript=36
+    [OK] s(F) = t - p: computed=2675 manuscript=2675
+    [OK] s(C(F)) = t - 2m + 1: computed=15985 manuscript=15985
+    [OK] #F: computed=1 manuscript=1
+    [OK] #G: computed=1 manuscript=1
+    [OK] F (Table 2): computed=[1, 18, 166, 249, 498, 747, 996] manuscript=[1, 18, 166, 249, 498, 747, 996]
+    [OK] sum F: computed=2675 manuscript=2675
+    [OK] sum C(F): computed=15985 manuscript=15985
+    [OK] G (Table 2): computed=[15, 30, 36, 45, 60, 249, 332, 415, 498, 996] manuscript=[15, 30, 36, 45, 60, 249, 332, 415, 498, 996]
+    [OK] C(G) = G: computed=True manuscript=True
+    [OK] sum G = t - p + 1: computed=2676 manuscript=2676
+    [OK] no outer set contains 1: computed=0 manuscript=0
+  direct k=1 (N=645243660, 36 orbits, MITM, 0.0s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=2 (N=27867428431740, 54 orbits, MITM, 22.5s): #SP reps=1 #ESP reps=0  | predicted by Thm 2: 1/0  -> OK
+  direct k=3: skipped (72 orbits, too large for exhaustive meet-in-the-middle here)
+  explicit constructions: 43/43 valid (k in 1..128, incl. manuscript k = [1, 2, 3, 4, 8, 16, 32])
+========================================================================
+Pairwise disjointness (distinct primes, p_i does not divide m_j): True
+Manuscript's 56 explicit tests reproduced: 56/56
+Total explicit constructions checked: 344
+GLOBAL STATUS: ALL CHECKS PASSED
+elapsed 80.7s

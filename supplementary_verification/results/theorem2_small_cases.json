@@ -1,0 +1,276 @@
+{
+ "in_hyp": {
+  "cases": 3600,
+  "agree": 3600,
+  "sp_true": 81,
+  "sp_not_esp": 0,
+  "by_k": {
+   "1": [
+    3084,
+    3084
+   ],
+   "2": [
+    428,
+    428
+   ],
+   "3": [
+    56,
+    56
+   ],
+   "4": [
+    17,
+    17
+   ],
+   "5": [
+    6,
+    6
+   ],
+   "6": [
+    3,
+    3
+   ],
+   "7": [
+    2,
+    2
+   ],
+   "8": [
+    1,
+    1
+   ],
+   "9": [
+    1,
+    1
+   ],
+   "10": [
+    1,
+    1
+   ],
+   "11": [
+    1,
+    1
+   ]
+  }
+ },
+ "out_hyp": {
+  "cases": 9174,
+  "agree": 7833,
+  "disagree_examples": [
+   {
+    "m": 3,
+    "p": 2,
+    "k": 1,
+    "sigma": 4,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 4,
+    "p": 3,
+    "k": 2,
+    "sigma": 7,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 4,
+    "p": 3,
+    "k": 5,
+    "sigma": 7,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 4,
+    "p": 3,
+    "k": 8,
+    "sigma": 7,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 7,
+    "p": 2,
+    "k": 2,
+    "sigma": 8,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 8,
+    "p": 3,
+    "k": 3,
+    "sigma": 15,
+    "direct_sp_esp": [
+     3,
+     3
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 8,
+    "p": 3,
+    "k": 4,
+    "sigma": 15,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 8,
+    "p": 3,
+    "k": 6,
+    "sigma": 15,
+    "direct_sp_esp": [
+     2,
+     2
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 8,
+    "p": 3,
+    "k": 9,
+    "sigma": 15,
+    "direct_sp_esp": [
+     8,
+     8
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 8,
+    "p": 5,
+    "k": 3,
+    "sigma": 15,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 9,
+    "p": 2,
+    "k": 2,
+    "sigma": 13,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 9,
+    "p": 2,
+    "k": 6,
+    "sigma": 13,
+    "direct_sp_esp": [
+     2,
+     2
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 9,
+    "p": 2,
+    "k": 7,
+    "sigma": 13,
+    "direct_sp_esp": [
+     1,
+     1
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 9,
+    "p": 2,
+    "k": 8,
+    "sigma": 13,
+    "direct_sp_esp": [
+     3,
+     3
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   },
+   {
+    "m": 9,
+    "p": 2,
+    "k": 9,
+    "sigma": 13,
+    "direct_sp_esp": [
+     4,
+     4
+    ],
+    "layer_formula_sp_esp": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "sp_not_esp_examples_in_hyp": [],
+ "params": {
+  "M_MAX": 200,
+  "N_MAX": 400000
+ },
+ "seconds": 7.8
+}

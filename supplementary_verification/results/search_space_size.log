@@ -1,0 +1,8 @@
+m=   360 p=  1087: s(F)=   83; divisors <= s(F): 20; subsets with s(F):   1028 (avoiding 1:    532); also s(C(F))=451: 1; avoiding 1: 0
+m=   420 p=  1231: s(F)=  113; divisors <= s(F): 21; subsets with s(F):   1646 (avoiding 1:    825); also s(C(F))=505: 1; avoiding 1: 0
+m=   960 p=  2851: s(F)=  197; divisors <= s(F): 24; subsets with s(F):   6358 (avoiding 1:   3204); also s(C(F))=1129: 1; avoiding 1: 0
+m=  1200 p=  3691: s(F)=  153; divisors <= s(F): 24; subsets with s(F):   4346 (avoiding 1:   2206); also s(C(F))=1445: 1; avoiding 1: 0
+m=  4860 p= 14557: s(F)=  731; divisors <= s(F): 30; subsets with s(F): 156933 (avoiding 1:  82356); also s(C(F))=5569: 1; avoiding 1: 0
+m=  7080 p= 20389: s(F)= 1211; divisors <= s(F): 27; subsets with s(F):  18172 (avoiding 1:   9123); also s(C(F))=7441: 1; avoiding 1: 0
+m=  7740 p= 23017: s(F)= 1007; divisors <= s(F): 30; subsets with s(F):  97973 (avoiding 1:  49066); also s(C(F))=8545: 1; avoiding 1: 0
+m= 14940 p= 43189: s(F)= 2675; divisors <= s(F): 31; subsets with s(F): 133617 (avoiding 1:  67577); also s(C(F))=15985: 1; avoiding 1: 0

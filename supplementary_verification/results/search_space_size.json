@@ -1,0 +1,175 @@
+[
+ {
+  "m": 360,
+  "p": 1087,
+  "t": 1170,
+  "s(F)": 83,
+  "s(C(F))": 451,
+  "divisors_le_s(F)": 20,
+  "subsets_with_s(F)": 1028,
+  "subsets_with_s(F)_avoiding_1": 532,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    10,
+    12,
+    24,
+    36
+   ]
+  ]
+ },
+ {
+  "m": 420,
+  "p": 1231,
+  "t": 1344,
+  "s(F)": 113,
+  "s(C(F))": 505,
+  "divisors_le_s(F)": 21,
+  "subsets_with_s(F)": 1646,
+  "subsets_with_s(F)_avoiding_1": 825,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    7,
+    21,
+    84
+   ]
+  ]
+ },
+ {
+  "m": 960,
+  "p": 2851,
+  "t": 3048,
+  "s(F)": 197,
+  "s(C(F))": 1129,
+  "divisors_le_s(F)": 24,
+  "subsets_with_s(F)": 6358,
+  "subsets_with_s(F)_avoiding_1": 3204,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    12,
+    32,
+    40,
+    48,
+    64
+   ]
+  ]
+ },
+ {
+  "m": 1200,
+  "p": 3691,
+  "t": 3844,
+  "s(F)": 153,
+  "s(C(F))": 1445,
+  "divisors_le_s(F)": 24,
+  "subsets_with_s(F)": 4346,
+  "subsets_with_s(F)_avoiding_1": 2206,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    8,
+    24,
+    40,
+    80
+   ]
+  ]
+ },
+ {
+  "m": 4860,
+  "p": 14557,
+  "t": 15288,
+  "s(F)": 731,
+  "s(C(F))": 5569,
+  "divisors_le_s(F)": 30,
+  "subsets_with_s(F)": 156933,
+  "subsets_with_s(F)_avoiding_1": 82356,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    10,
+    45,
+    81,
+    108,
+    486
+   ]
+  ]
+ },
+ {
+  "m": 7080,
+  "p": 20389,
+  "t": 21600,
+  "s(F)": 1211,
+  "s(C(F))": 7441,
+  "divisors_le_s(F)": 27,
+  "subsets_with_s(F)": 18172,
+  "subsets_with_s(F)_avoiding_1": 9123,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    30,
+    118,
+    236,
+    354,
+    472
+   ]
+  ]
+ },
+ {
+  "m": 7740,
+  "p": 23017,
+  "t": 24024,
+  "s(F)": 1007,
+  "s(C(F))": 8545,
+  "divisors_le_s(F)": 30,
+  "subsets_with_s(F)": 97973,
+  "subsets_with_s(F)_avoiding_1": 49066,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    15,
+    45,
+    129,
+    172,
+    645
+   ]
+  ]
+ },
+ {
+  "m": 14940,
+  "p": 43189,
+  "t": 45864,
+  "s(F)": 2675,
+  "s(C(F))": 15985,
+  "divisors_le_s(F)": 31,
+  "subsets_with_s(F)": 133617,
+  "subsets_with_s(F)_avoiding_1": 67577,
+  "subsets_with_both_sums": 1,
+  "with_both_sums_avoiding_1": 0,
+  "solutions": [
+   [
+    1,
+    18,
+    166,
+    249,
+    498,
+    747,
+    996
+   ]
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+Under hypothesis sigma(m) <= 2p-2: 3600/3600 exact count agreements; by k: {'1': [3084, 3084], '2': [428, 428], '3': [56, 56], '4': [17, 17], '5': [6, 6], '6': [3, 3], '7': [2, 2], '8': [1, 1], '9': [1, 1], '10': [1, 1], '11': [1, 1]}
+  SP cases: 81; SP-but-not-ESP cases: 0
+  first SP-not-ESP examples (m,p,k,N,#reps): []
+Outside the hypothesis (p <= sigma(m) but sigma(m) > 2p-2): 7833/9174 agreements
+  examples of disagreement: [{'m': 3, 'p': 2, 'k': 1, 'sigma': 4, 'direct_sp_esp': [1, 1], 'layer_formula_sp_esp': [0, 0]}, {'m': 4, 'p': 3, 'k': 2, 'sigma': 7, 'direct_sp_esp': [1, 1], 'layer_formula_sp_esp': [0, 0]}, {'m': 4, 'p': 3, 'k': 5, 'sigma': 7, 'direct_sp_esp': [1, 1], 'layer_formula_sp_esp': [0, 0]}, {'m': 4, 'p': 3, 'k': 8, 'sigma': 7, 'direct_sp_esp': [1, 1], 'layer_formula_sp_esp': [0, 0]}, {'m': 7, 'p': 2, 'k': 2, 'sigma': 8, 'direct_sp_esp': [1, 1], 'layer_formula_sp_esp': [0, 0]}]
+elapsed 7.8s

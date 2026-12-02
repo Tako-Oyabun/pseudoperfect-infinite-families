@@ -1,0 +1,1036 @@
+[
+ {
+  "family": "F1",
+  "m": 360,
+  "p": 1087,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^3 * 3^2 * 5^1",
+  "tau": 24,
+  "sigma": 1170,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    10,
+    12,
+    24,
+    36
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    15,
+    18,
+    20,
+    30,
+    40,
+    45,
+    60,
+    72,
+    90,
+    120,
+    180,
+    360
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    10,
+    18,
+    20,
+    36
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12,
+    15,
+    24,
+    30,
+    40,
+    45,
+    60,
+    72,
+    90,
+    120,
+    180,
+    360
+   ]
+  ],
+  "pair_count": 1,
+  "pair_count_dp": 1,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 391320,
+    "orbits": 24,
+    "method": "dict-DP",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.44
+   },
+   "2": {
+    "N": 425364840,
+    "orbits": 36,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.02
+   },
+   "3": {
+    "N": 462371581080,
+    "orbits": 48,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 2.07
+   }
+  }
+ },
+ {
+  "family": "F2",
+  "m": 420,
+  "p": 1231,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^2 * 3^1 * 5^1 * 7^1",
+  "tau": 24,
+  "sigma": 1344,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    7,
+    21,
+    84
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    14,
+    15,
+    20,
+    28,
+    30,
+    35,
+    42,
+    60,
+    70,
+    105,
+    140,
+    210,
+    420
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    7,
+    12,
+    35,
+    60
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    14,
+    15,
+    20,
+    21,
+    28,
+    30,
+    42,
+    70,
+    84,
+    105,
+    140,
+    210,
+    420
+   ]
+  ],
+  "pair_count": 1,
+  "pair_count_dp": 1,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 517020,
+    "orbits": 24,
+    "method": "dict-DP",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.68
+   },
+   "2": {
+    "N": 636451620,
+    "orbits": 36,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.02
+   },
+   "3": {
+    "N": 783471944220,
+    "orbits": 48,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 2.02
+   }
+  }
+ },
+ {
+  "family": "F3",
+  "m": 960,
+  "p": 2851,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^6 * 3^1 * 5^1",
+  "tau": 28,
+  "sigma": 3048,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    12,
+    32,
+    40,
+    48,
+    64
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    15,
+    16,
+    20,
+    24,
+    30,
+    60,
+    80,
+    96,
+    120,
+    160,
+    192,
+    240,
+    320,
+    480,
+    960
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    10,
+    12,
+    80,
+    96
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    15,
+    16,
+    20,
+    24,
+    30,
+    32,
+    40,
+    48,
+    60,
+    64,
+    120,
+    160,
+    192,
+    240,
+    320,
+    480,
+    960
+   ]
+  ],
+  "pair_count": 1,
+  "pair_count_dp": 1,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 2736960,
+    "orbits": 28,
+    "method": "dict-DP",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 5.14
+   },
+   "2": {
+    "N": 7803072960,
+    "orbits": 42,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.21
+   },
+   "3": {
+    "status": "skipped",
+    "orbits": 56
+   }
+  }
+ },
+ {
+  "family": "F4",
+  "m": 1200,
+  "p": 3691,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^4 * 3^1 * 5^2",
+  "tau": 30,
+  "sigma": 3844,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    8,
+    24,
+    40,
+    80
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    16,
+    20,
+    25,
+    30,
+    48,
+    50,
+    60,
+    75,
+    100,
+    120,
+    150,
+    200,
+    240,
+    300,
+    400,
+    600,
+    1200
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    20,
+    24,
+    50,
+    60
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    16,
+    25,
+    30,
+    40,
+    48,
+    75,
+    80,
+    100,
+    120,
+    150,
+    200,
+    240,
+    300,
+    400,
+    600,
+    1200
+   ]
+  ],
+  "pair_count": 3,
+  "pair_count_dp": 3,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 4429200,
+    "orbits": 30,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.0
+   },
+   "2": {
+    "N": 16348177200,
+    "orbits": 45,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.7
+   },
+   "3": {
+    "status": "skipped",
+    "orbits": 60
+   }
+  }
+ },
+ {
+  "family": "F5",
+  "m": 4860,
+  "p": 14557,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^2 * 3^5 * 5^1",
+  "tau": 36,
+  "sigma": 15288,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    10,
+    45,
+    81,
+    108,
+    486
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    12,
+    15,
+    18,
+    20,
+    27,
+    30,
+    36,
+    54,
+    60,
+    90,
+    135,
+    162,
+    180,
+    243,
+    270,
+    324,
+    405,
+    540,
+    810,
+    972,
+    1215,
+    1620,
+    2430,
+    4860
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    12,
+    36,
+    54,
+    90,
+    135,
+    405
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    15,
+    18,
+    20,
+    27,
+    30,
+    45,
+    60,
+    81,
+    108,
+    162,
+    180,
+    243,
+    270,
+    324,
+    486,
+    540,
+    810,
+    972,
+    1215,
+    1620,
+    2430,
+    4860
+   ]
+  ],
+  "pair_count": 5,
+  "pair_count_dp": 5,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 70747020,
+    "orbits": 36,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.02
+   },
+   "2": {
+    "N": 1029864370140,
+    "orbits": 54,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 21.73
+   },
+   "3": {
+    "status": "skipped",
+    "orbits": 72
+   }
+  }
+ },
+ {
+  "family": "F6",
+  "m": 7080,
+  "p": 20389,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^3 * 3^1 * 5^1 * 59^1",
+  "tau": 32,
+  "sigma": 21600,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    30,
+    118,
+    236,
+    354,
+    472
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20,
+    24,
+    40,
+    59,
+    60,
+    120,
+    177,
+    295,
+    590,
+    708,
+    885,
+    1180,
+    1416,
+    1770,
+    2360,
+    3540,
+    7080
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    8,
+    24,
+    295,
+    885
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    20,
+    30,
+    40,
+    59,
+    60,
+    118,
+    120,
+    177,
+    236,
+    354,
+    472,
+    590,
+    708,
+    1180,
+    1416,
+    1770,
+    2360,
+    3540,
+    7080
+   ]
+  ],
+  "pair_count": 1,
+  "pair_count_dp": 1,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 144354120,
+    "orbits": 32,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.01
+   },
+   "2": {
+    "N": 2943236152680,
+    "orbits": 48,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 2.42
+   },
+   "3": {
+    "status": "skipped",
+    "orbits": 64
+   }
+  }
+ },
+ {
+  "family": "F7",
+  "m": 7740,
+  "p": 23017,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^2 * 3^2 * 5^1 * 43^1",
+  "tau": 36,
+  "sigma": 24024,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    15,
+    45,
+    129,
+    172,
+    645
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    12,
+    18,
+    20,
+    30,
+    36,
+    43,
+    60,
+    86,
+    90,
+    180,
+    215,
+    258,
+    387,
+    430,
+    516,
+    774,
+    860,
+    1290,
+    1548,
+    1935,
+    2580,
+    3870,
+    7740
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    15,
+    30,
+    60,
+    129,
+    258,
+    516
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    12,
+    18,
+    20,
+    36,
+    43,
+    45,
+    86,
+    90,
+    172,
+    180,
+    215,
+    387,
+    430,
+    645,
+    774,
+    860,
+    1290,
+    1548,
+    1935,
+    2580,
+    3870,
+    7740
+   ]
+  ],
+  "pair_count": 3,
+  "pair_count_dp": 3,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 178151580,
+    "orbits": 36,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.02
+   },
+   "2": {
+    "N": 4100514916860,
+    "orbits": 54,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 21.56
+   },
+   "3": {
+    "status": "skipped",
+    "orbits": 72
+   }
+  }
+ },
+ {
+  "family": "F8",
+  "m": 14940,
+  "p": 43189,
+  "p_prime_trial": true,
+  "p_prime_mr": true,
+  "p_divides_m": false,
+  "factorization": "2^2 * 3^2 * 5^1 * 83^1",
+  "tau": 36,
+  "sigma": 45864,
+  "p_le_sigma": true,
+  "sigma_le_2p_minus_2": true,
+  "six_divides_m": true,
+  "outer_count": 1,
+  "outer_count_with_1": 0,
+  "outer_count_dp": 1,
+  "outer_count_with_1_dp": 0,
+  "F_sets": [
+   [
+    1,
+    18,
+    166,
+    249,
+    498,
+    747,
+    996
+   ]
+  ],
+  "A_sets": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    12,
+    15,
+    20,
+    30,
+    36,
+    45,
+    60,
+    83,
+    90,
+    180,
+    332,
+    415,
+    830,
+    1245,
+    1494,
+    1660,
+    2490,
+    2988,
+    3735,
+    4980,
+    7470,
+    14940
+   ]
+  ],
+  "sym_count": 1,
+  "G_sets": [
+   [
+    15,
+    30,
+    36,
+    45,
+    60,
+    249,
+    332,
+    415,
+    498,
+    996
+   ]
+  ],
+  "B_sym_sets": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    12,
+    18,
+    20,
+    83,
+    90,
+    166,
+    180,
+    747,
+    830,
+    1245,
+    1494,
+    1660,
+    2490,
+    2988,
+    3735,
+    4980,
+    7470,
+    14940
+   ]
+  ],
+  "pair_count": 1,
+  "pair_count_dp": 1,
+  "tables_match": true,
+  "direct": {
+   "1": {
+    "N": 645243660,
+    "orbits": 36,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 0.02
+   },
+   "2": {
+    "N": 27867428431740,
+    "orbits": 54,
+    "method": "MITM",
+    "sp_reps": 1,
+    "esp_reps": 0,
+    "pred_sp": 1,
+    "pred_esp": 0,
+    "agree": true,
+    "seconds": 22.46
+   },
+   "3": {
+    "status": "skipped",
+    "orbits": 72
+   }
+  }
+ }
+]

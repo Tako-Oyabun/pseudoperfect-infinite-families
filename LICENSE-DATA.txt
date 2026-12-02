@@ -1,0 +1,9 @@
+Documentation and data — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Licensor and attribution: Angelo Mellino, 2026.
+Title: Eight Infinite Families of Strongly Pseudoperfect Numbers That Are Not Extremely Strongly Pseudoperfect — computational supplement.
+
+The documentation, certificates, numerical results and execution records in this repository are made available under CC BY 4.0, to the extent that licensable rights exist. Attribute the source and indicate changes. The license text is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Verification software (.py and .sh files) is instead distributed under the MIT license in LICENSE-MIT.txt. Third-party dependencies retain their own licenses.
